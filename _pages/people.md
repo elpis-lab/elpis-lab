@@ -91,17 +91,6 @@ profiles:
     scholar_userid: lmSlfJIAAAAJ
     image_circular: false
   - align: left
-    name:  Kashif Khurshid Noori
-    website: 
-    image: people/kashif.jpg
-    type: ms
-    current_position: ""
-    degree: "M.S. in Computer Science"
-    github_username: noorikashif
-    linkedin_username: kashifnoori
-    scholar_userid: 
-    image_circular: false
-  - align: left
     name: Donghyung Lee
     website: 
     image: people/Dean.jpg
@@ -110,17 +99,6 @@ profiles:
     degree: "M.S. in Computer Science"
     github_username: eastbright99
     linkedin_username: donghyung
-    scholar_userid: 
-    image_circular: false
-  - align: left
-    name: Adil Shiyas 
-    website: 
-    image: people/adil.png
-    type: ms
-    current_position: ""
-    degree: "M.S. in Computer Science"
-    github_username: adilshiyas
-    linkedin_username: adil-shiyas-a3a9a0239
     scholar_userid: 
     image_circular: false
   
@@ -132,7 +110,7 @@ profiles:
     website: https://www.linkedin.com/in/niranjan-kumar-ilampooranan
     type: alumni
     graduation_year: 2025
-    current_position: ""
+    current_position: "Robotics Engineer, Motion Planning at Contoro Robotics"
     degree: "M.S. in Computer Science"
     github_username: red-lightning10
     linkedin_username: niranjan-kumar-ilampooranan
@@ -143,7 +121,7 @@ profiles:
     website: "https://blog.edwinclement08.com/"
     type: alumni
     graduation_year: 2025
-    current_position: ""
+    current_position: "Senior Software Engineer at FireAI"
     degree: "M.S. in Computer Science"
     github_username: edwinclement08
     linkedin_username: edwinclement08
@@ -153,7 +131,7 @@ profiles:
     website: "https://udaygirish.github.io"
     type: alumni
     graduation_year: 2025
-    current_position: "Senior Machine Learning Engineer at webAI"
+    current_position: "Senior Machine Learning Engineer at Tiger Analytics"
     degree: "M.S. in Computer Science"
     github_username: udaygirish
     linkedin_username: udaygirish-maradana
@@ -164,7 +142,7 @@ profiles:
     website: ""
     type: alumni
     graduation_year: 2025
-    current_position: ""
+    current_position: "Applied AI Scientist at sirrus.ai"
     degree: "M.S. in Computer Science"
     github_username: VenkateshRoshan
     linkedin_username: abven
@@ -174,7 +152,7 @@ profiles:
     website: "https://adhithiyan03.github.io/STA.github.io/"
     type: alumni
     graduation_year: 2025
-    current_position: ""
+    current_position: "Researcher at Thespian Labs"
     degree: "M.S. in Computer Science"
     github_username: Adhithiyan03
     linkedin_username: thanikai-adhithiyan-s
@@ -189,6 +167,30 @@ profiles:
     degree: "M.S. in Computer Science"
     github_username: ZhunC
     linkedin_username: zhun-cheng-6a1b06192
+    image_circular: false
+  - align: left
+    name:  Kashif Khurshid Noori
+    website: 
+    image: people/kashif.jpg
+    type: alumni
+    graduation_year: 2026
+    current_position: "Robotics Software Engineer at Vecna Robotics"
+    degree: "M.S. in Computer Science"
+    github_username: noorikashif
+    linkedin_username: kashifnoori
+    scholar_userid: 
+    image_circular: false
+  - align: left
+    name: Adil Shiyas 
+    website: 
+    image: people/adil.png
+    type: alumni
+    graduation_year: 2026
+    current_position: "Machine Learning and Manipulation Intern at Persona AI"
+    degree: "M.S. in Computer Science"
+    github_username: adilshiyas
+    linkedin_username: adil-shiyas-a3a9a0239
+    scholar_userid: 
     image_circular: false
 
 ---
