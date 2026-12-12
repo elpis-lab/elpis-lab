@@ -177,16 +177,10 @@
           <div class="periodical">
           {% if entry.type == "article" %}
             <em>{{entry.journal}},</em>
-          {% endif %}
-          {% if entry.type == "inproceedings" %}
-            <em>In {{entry.booktitle}},</em>
-          {% endif %}
-          {% if entry.type == "misc" %}
-            {% if entry.archivePrefix and entry.archivePrefix == "arXiv" %}
-            <em>arXiv Preprint,</em>
-            {% elsif entry.booktitle %}
-            <em>In {{entry.booktitle}},</em>
-            {% endif %}
+          {% elsif entry.booktitle %}
+            <em>{{entry.booktitle}},</em>
+          {% elsif entry.type == "misc" and entry.archiveprefix == "arXiv" %}
+            <em>arXiv preprint,</em>
           {% endif %}
           {% if entry.year %}
             {{entry.year}}
