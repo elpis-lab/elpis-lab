@@ -1,0 +1,156 @@
+.project-page--strips-wm {
+  max-width: 940px;
+  margin: auto;
+  font-weight: 400;
+
+  .project-hero {
+    margin-bottom: 2.5rem;
+  }
+
+  .project-subtitle {
+    max-width: 48rem;
+    color: inherit;
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+    text-wrap: balance;
+  }
+
+  .project-authors {
+    display: block;
+    font-size: 1.15rem;
+
+    a {
+      font-weight: 500;
+      white-space: nowrap;
+    }
+  }
+
+  .project-affiliation,
+  .project-venue {
+    margin: 0.2rem auto;
+    color: inherit;
+    font-size: 1rem;
+    font-weight: 400;
+    text-wrap: balance;
+  }
+
+  .project-venue {
+    font-style: italic;
+  }
+
+  .project-links {
+    margin-top: 0.8rem;
+    gap: 1.5rem;
+  }
+
+  .project-link {
+    border: 0;
+    padding: 0.4rem 0;
+    background: none;
+    box-shadow: none;
+    color: var(--global-theme-color);
+    font-size: 1rem;
+    font-weight: 500;
+    transform: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  .project-content {
+    font-size: clamp(1.04rem, 1.6vw, 1.14rem);
+    line-height: 1.65;
+
+    > section {
+      margin: 3rem auto;
+    }
+
+    h2,
+    p,
+    figcaption,
+    details,
+    .graph-comparison {
+      max-width: 47rem;
+      margin-inline: auto;
+      text-align: left;
+    }
+
+    h2 {
+      font-size: clamp(1.55rem, 3.2vw, 2rem);
+      text-wrap: balance;
+    }
+
+    p {
+      text-wrap: pretty;
+    }
+  }
+
+  .project-figure {
+    margin: 2rem auto;
+
+    img {
+      border-radius: 0;
+    }
+
+    figcaption {
+      color: inherit;
+      opacity: 0.8;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      margin-top: 1rem;
+    }
+  }
+
+  .graph-comparison {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+
+    > div {
+      flex: 1 1 24rem;
+    }
+
+    figure {
+      max-width: 15rem;
+      margin: 0 auto 1rem;
+    }
+  }
+
+  summary {
+    color: var(--global-theme-color);
+    cursor: pointer;
+    font-size: 1rem;
+  }
+
+  .project-table-wrap {
+    margin: 1rem auto;
+    overflow-x: auto;
+  }
+
+  .project-table {
+    width: 100%;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+
+    th,
+    td {
+      border-bottom: 1px solid var(--global-divider-color);
+      padding: 0.35rem 0.2rem;
+      font-size: clamp(0.8rem, 2vw, 0.95rem);
+    }
+
+    th:first-child {
+      text-align: left;
+    }
+  }
+
+  #acknowledgments-heading {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+
+    + p {
+      font-size: 1rem;
+    }
+  }
+}
