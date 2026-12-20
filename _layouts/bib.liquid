@@ -111,8 +111,9 @@
           {{reference}}
         {% else %}
           <div class="title">
-            {% if primary_link %}
-              <a class="pub-title-project-link" href="{{ primary_link }}"{% if primary_link_external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ entry.title }}</a>
+            {% assign title_link = entry.title_url | default: primary_link %}
+            {% if title_link %}
+              <a class="pub-title-project-link" href="{{ title_link }}"{% if entry.title_url or primary_link_external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ entry.title }}</a>
             {% else %}
               {{ entry.title }}
             {% endif %}

@@ -311,6 +311,7 @@ scholar:
       - talk
       - code
       - website
+      - title_url
       - project
       - abbr
       - note
@@ -356,6 +357,7 @@ filtered_bibtex_keywords:
     supp,
     video,
     website,
+    title_url,
     project,
   ]
 
